@@ -1,4 +1,8 @@
-# Question-writing standards
+# Question-writing standards: the Four-Reason Check
+
+> Explain all four, recall none.
+
+Each item carries four reasons: one for the key and one against each distractor.
 - One concept per question; recall or one-step direct application.
 - Stem: 14-24 words, one clinical fact, ends with the question and a question mark.
 - Four homogeneous options (same category and grammar); word-count ratio 1.20 or less.
