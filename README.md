@@ -4,6 +4,11 @@
 
 Created by Mohamed Abdel-Daim.
 
+DOI: [10.5281/zenodo.25535333](https://doi.org/10.5281/zenodo.25535333) (version 1.1, archived on Zenodo).
+
+## How to cite
+Abdel-Daim, M. M. (2026). Abdel-Daim SPLE Quiz Skill (Version 1.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25535333
+
 Turn a question sheet into editable PowerPoint quiz decks: 30 SPLE-style questions in two parts,
 a 5-second timer, explanations for every option, running score and references.
 
