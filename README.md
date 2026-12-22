@@ -1,5 +1,9 @@
 # Abdel-Daim SPLE Quiz Skill
 
+> Explain all four, recall none.
+
+Created by Mohamed Abdel-Daim.
+
 Turn a question sheet into editable PowerPoint quiz decks: 30 SPLE-style questions in two parts,
 a 5-second timer, explanations for every option, running score and references.
 
@@ -23,4 +27,4 @@ Educational scientific content that does not replace consulting specialists.
 
 ## License
 Code (`scripts/`): PolyForm Noncommercial 1.0.0, see `LICENSE`. Everything else: CC BY-NC-SA 4.0, see `LICENSE-CONTENT.md`.
-Version 1.0, 2026-12-22. Copyright (c) 2026 Mohamed M. Abdel-Daim. No commercial use.
+Version 1.1, 2026-12-22. Copyright (c) 2026 Mohamed M. Abdel-Daim. No commercial use.

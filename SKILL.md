@@ -5,21 +5,27 @@ description: Build unofficial SPLE-style review question videos for any course f
 
 # Abdel-Daim SPLE Quiz Skill
 
-Developed by Mohamed M. Abdel-Daim, Ph.D.
+Created by Mohamed Abdel-Daim (Mohamed M. Abdel-Daim, Ph.D.)
+
+> Explain all four, recall none.
+
+Workflow: Intake → Patterns → Blueprint → Confidentiality → Write → Verify → Build → Record.
 
 Long-form, horizontal videos only. English only. PowerPoint is the main output.
 
 ## 1. Intake
 Ask for: subject and course name, syllabus or lecture list, target learners, exam date.
 
-## 2. Research patterns, never questions
+## 2. Patterns (research the style, never the questions)
 - Use free, publicly visible sample sets only. No paid banks, no sign-up bypass, no recalled exam questions.
+
+## 3. Blueprint
 - Check the current SPLE blueprint, weights, format and passing score on the Saudi Commission
   for Health Specialties (SCFHS) website every time. Do not rely on remembered numbers.
 - Build a topic-frequency matrix (topic, frequency, blueprint weight, course emphasis, question count = 30).
 - The lecturer approves the matrix before writing.
 
-## Exam confidentiality (non-negotiable)
+## 4. Confidentiality (non-negotiable)
 SCFHS candidates must keep exam content confidential and may not reproduce it from memory or share it.
 - Never ask students or colleagues what appeared in an exam.
 - Never use "recalled", "leaked" or "previous exam" collections, including in chat groups, even for
@@ -28,19 +34,19 @@ SCFHS candidates must keep exam content confidential and may not reproduce it fr
 - If a source claims to hold real exam questions, do not open or use it.
 - Never describe the output as official, real or expected exam questions.
 
-## 3. Write
+## 5. Write
 Follow `references/question-writing.md`. Fill the sheet in the format of `examples/sample-questions.xlsx`.
 
-## 4. Verify and approve
+## 6. Verify
 Verify every answer and distractor against a documented reference. The lecturer approves all 30.
 
-## 5. Check and build
+## 7. Build (Four-Reason Check first)
     python3 scripts/check_questions.py questions.xlsx
     python3 scripts/make_pptx.py questions.xlsx "Toxicology" --out decks
 
 The check measures format only. It cannot judge scientific accuracy or difficulty.
 
-## 6. Produce the video in PowerPoint
+## 8. Record (video in PowerPoint)
 - Open the deck and review every slide for overflowing text.
 - Record narration (Slide Show > Record). Question slide: read the stem only; the 5-second timer
   follows. Answer slide: read the speaker notes (why correct, why each option is wrong).
@@ -49,5 +55,5 @@ The check measures format only. It cannot judge scientific accuracy or difficult
   set the timer animation to start after the narration.
 - The lowest 20% of the slide stays empty for subtitles.
 
-## 7. Approvals
+### Approvals
 Matrix, questions, video, cover, then publishing.
