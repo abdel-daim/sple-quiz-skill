@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Abdel-Daim SPLE Quiz Skill. Created by Mohamed Abdel-Daim. Explain all four, recall none.
 """Build editable PowerPoint decks from a question sheet.
 Usage: make_pptx.py FILE.xlsx "Subject" [--sample] [--out DIR]"""
 import argparse, pathlib, sys

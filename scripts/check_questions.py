@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Check an SPLE-style question sheet (.xlsx). Usage: check_questions.py FILE [--sample]"""
+"""Four-Reason Check for an SPLE-style question sheet (.xlsx). Explain all four, recall none.
+Created by Mohamed Abdel-Daim. Usage: check_questions.py FILE [--sample]"""
 import re, sys
 from openpyxl import load_workbook
 
@@ -62,5 +63,5 @@ def check(qs, sample=False):
 if __name__ == "__main__":
     qs = load(sys.argv[1])
     errs = check(qs, "--sample" in sys.argv)
-    print("\n".join(errs) if errs else f"OK: {len(qs)} questions passed.")
+    print("\n".join(errs) if errs else f"Four-Reason Check OK: {len(qs)} questions passed.")
     sys.exit(1 if errs else 0)
